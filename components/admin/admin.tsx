@@ -28,7 +28,7 @@ export default function Admin() {
           <h3 className="font-bold text-lg md:text-xl lg:text-2xl">Admin</h3>
           <div className="divider mt-1 mb-2"></div>
           <div className="shrink-0">
-            <div className="tabs tabs-lifted">
+            <div className="tabs tabs-box">
               <input
                 type="radio"
                 name="my_tabs_3"
