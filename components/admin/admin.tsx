@@ -23,50 +23,52 @@ export default function Admin() {
       >
         <UserStar size={16} />
       </button>
-      <dialog id="admin-modal" className="modal p-5 items-start">
-        <div className="modal-box max-w-[calc(56rem-2.5rem)] w-full bg-base-200">
-          <h3 className="font-bold text-xl md:text-2xl">Admin</h3>
-          <div className="divider mt-1"></div>
-          <div className="tabs tabs-lift">
-            <input
-              type="radio"
-              name="my_tabs_3"
-              className="tab"
-              aria-label="RBAC"
-              defaultChecked
-            />
-            <div className="tab-content bg-base-100 border-base-300 p-6">
-              <RBAC />
-            </div>
+      <dialog id="admin-modal" className="modal p-2 md:p-5 items-start">
+        <div className="modal-box max-w-full md:max-w-[calc(56rem-2.5rem)] w-full bg-base-200 p-3 md:p-6 max-h-[calc(100vh-2rem)] md:max-h-[calc(100vh-5rem)] flex flex-col">
+          <h3 className="font-bold text-lg md:text-xl lg:text-2xl">Admin</h3>
+          <div className="divider mt-1 mb-2"></div>
+          <div className="shrink-0">
+            <div className="tabs tabs-lifted">
+              <input
+                type="radio"
+                name="my_tabs_3"
+                className="tab"
+                aria-label="RBAC"
+                defaultChecked
+              />
+              <div className="tab-content bg-base-100 border-base-300 p-3 md:p-6 rounded-box overflow-y-auto max-h-[calc(100vh-12rem)] md:max-h-[calc(100vh-15rem)]">
+                <RBAC />
+              </div>
 
-            <input
-              type="radio"
-              name="my_tabs_3"
-              className="tab"
-              aria-label="ABAC"
-            />
-            <div className="tab-content bg-base-100 border-base-300 p-6">
-              <ABAC />
-            </div>
+              <input
+                type="radio"
+                name="my_tabs_3"
+                className="tab"
+                aria-label="ABAC"
+              />
+              <div className="tab-content bg-base-100 border-base-300 p-3 md:p-6 rounded-box overflow-y-auto max-h-[calc(100vh-12rem)] md:max-h-[calc(100vh-15rem)]">
+                <ABAC />
+              </div>
 
-            <input
-              type="radio"
-              name="my_tabs_3"
-              className="tab"
-              aria-label="REBAC"
-            />
-            <div className="tab-content bg-base-100 border-base-300 p-6">
-              <REBAC />
-            </div>
+              <input
+                type="radio"
+                name="my_tabs_3"
+                className="tab"
+                aria-label="REBAC"
+              />
+              <div className="tab-content bg-base-100 border-base-300 p-3 md:p-6 rounded-box overflow-y-auto max-h-[calc(100vh-12rem)] md:max-h-[calc(100vh-15rem)]">
+                <REBAC />
+              </div>
 
-            <input
-              type="radio"
-              name="my_tabs_3"
-              className="tab"
-              aria-label="ACL"
-            />
-            <div className="tab-content bg-base-100 border-base-300 p-6">
-              <ACL />
+              <input
+                type="radio"
+                name="my_tabs_3"
+                className="tab"
+                aria-label="ACL"
+              />
+              <div className="tab-content bg-base-100 border-base-300 p-3 md:p-6 rounded-box overflow-y-auto max-h-[calc(100vh-12rem)] md:max-h-[calc(100vh-15rem)]">
+                <ACL />
+              </div>
             </div>
           </div>
         </div>

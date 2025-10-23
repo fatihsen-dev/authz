@@ -48,7 +48,7 @@ export default function RBAC() {
 
   return (
     <div className="space-y-2">
-      <div className="flex items-center justify-center gap-2">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2">
         <input
           type="text"
           className="input bg-base-200 input-bordered focus:outline-none w-full"
@@ -56,11 +56,14 @@ export default function RBAC() {
           value={newRoleName}
           onChange={(e) => setNewRoleName(e.target.value)}
         />
-        <button className="btn btn-primary" onClick={addNewRole}>
+        <button
+          className="btn btn-primary whitespace-nowrap"
+          onClick={addNewRole}
+        >
           Add Role
         </button>
       </div>
-      <div className="overflow-x-auto w-full max-h-[400px] overflow-y-auto rounded-lg bg-base-200">
+      <div className="overflow-auto w-full max-h-[400px] rounded-lg bg-base-200">
         <table className="table">
           <thead>
             <tr>
@@ -98,7 +101,7 @@ export default function RBAC() {
       <div className="rounded-lg bg-base-200 px-4 py-3">
         <h3 className="font-bold text-lg">{user.name}</h3>
         <div className="divider my-1"></div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {rbac.roles.map((role) => (
             <button
               key={role.name}
